@@ -11,6 +11,8 @@ ECG signal augmentations for PyTorch, built for representation and self-supervis
 - Single records, multi-lead records and batches, as PyTorch tensors or NumPy arrays, on CPU or GPU.
 - Per-sample application probabilities and reproducible randomness through `torch.Generator`.
 
+An earlier version was used to pre-train [WildECG](https://github.com/klean2050/WildECG), a self-supervised model for ECG collected in the wild.
+
 ![Lead II of a synthetic ECG before and after representative augmentations](docs/images/augmentations.png)
 
 ## Installation
